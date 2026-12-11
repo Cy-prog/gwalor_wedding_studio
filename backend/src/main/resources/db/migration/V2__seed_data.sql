@@ -1,0 +1,202 @@
+INSERT INTO site_settings (
+    id, agency_name, agency_name_hi, tagline, tagline_hi, city, city_hi,
+    phone, whatsapp_number, email, address, address_hi,
+    google_maps_url, google_maps_embed_url,
+    hero_media_type, hero_image_url, hero_poster_url,
+    instagram_url, youtube_url, facebook_url
+) VALUES (
+    1,
+    'Agency Name',
+    'एजेंसी का नाम',
+    'Timeless Wedding Photography & Films',
+    'सदाबहार वेडिंग फ़ोटोग्राफ़ी और फ़िल्में',
+    'Gwalior, Madhya Pradesh',
+    'ग्वालियर, मध्य प्रदेश',
+    '+91 98000 00000',
+    '919800000000',
+    'hello@agencyname.example',
+    'Studio Address Line 1, City Centre, Gwalior, Madhya Pradesh 474011',
+    'स्टूडियो पता पंक्ति 1, सिटी सेंटर, ग्वालियर, मध्य प्रदेश 474011',
+    'https://maps.google.com/?q=City+Centre+Gwalior+Madhya+Pradesh',
+    'https://www.google.com/maps?q=City+Centre+Gwalior+Madhya+Pradesh&output=embed',
+    'image',
+    'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1920&q=80',
+    'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=70',
+    'https://instagram.com',
+    'https://youtube.com',
+    'https://facebook.com'
+);
+
+INSERT INTO about_content (
+    id, headline, headline_hi,
+    story_paragraphs_json, story_paragraphs_hi_json,
+    approach_title, approach_title_hi,
+    approach_points_json, approach_points_hi_json,
+    experience_summary, experience_summary_hi,
+    team_members_json
+) VALUES (
+    1,
+    'Crafting Calm, Honest Wedding Memories in Gwalior',
+    'ग्वालियर में सहज और सच्ची वेडिंग यादों का सृजन',
+    '["[Placeholder Agency Story Paragraph 1] Based in Gwalior, Madhya Pradesh, our studio was founded with a simple belief: wedding photography should feel calm, respectful, and deeply personal to every family.","[Placeholder Agency Story Paragraph 2] Weddings in our region bring together treasured customs, multi-generational warmth, and vibrant celebrations. Instead of turning your wedding into a noisy film set, we blend in quietly so you can live every moment fully."]',
+    '["[प्लेसहोल्डर स्टूडियो परिचय 1] ग्वालियर, मध्य प्रदेश में स्थित हमारे स्टूडियो की शुरुआत एक सरल विचार से हुई: वेडिंग फ़ोटोग्राफ़ी हर परिवार के लिए सहज, सम्मानजनक और आत्मीय होनी चाहिए।","[प्लेसहोल्डर स्टूडियो परिचय 2] हमारे क्षेत्र की शादियाँ परंपराओं, अपनों के स्नेह और उत्सव का संगम होती हैं। हम बिना शोर या दखल के हर खास पल को संजोते हैं ताकि आप खुलकर हर रस्म का आनंद ले सकें।"]',
+    'How We Work With Families',
+    'परिवारों के साथ हमारी कार्यशैली',
+    '["Pre-event planning call with the family so timings and key rituals are mapped clearly.","Balanced coverage: candid emotion for the couple, respectful portraits for elders and guests.","Clean, natural colour grading that stays timeless years from now.","Dedicated point of contact on phone and WhatsApp from enquiry to album delivery."]',
+    '["समारोह से पहले परिवार के साथ योजना वार्ता ताकि हर रस्म और समय की स्पष्ट जानकारी रहे।","संतुलित कवरेज: दूल्हा-दुल्हन के स्वाभाविक पल और बुजुर्गों व मेहमानों के सम्मानजनक पोर्ट्रेट।","प्राकृतिक और सदाबहार कलर ग्रेडिंग जो वर्षों बाद भी उतनी ही खूबसूरत लगे।","पूछताछ से लेकर एल्बम डिलीवरी तक फ़ोन और व्हाट्सएप पर सीधा संपर्क।"]',
+    '[Placeholder Experience Note] Serving families across Gwalior, Morena, Shivpuri, Datia, Jhansi, and destination venues across India. Update exact years of experience and studio milestones via the Admin Dashboard.',
+    '[प्लेसहोल्डर अनुभव नोट] ग्वालियर, मुरैना, शिवपुरी, दतिया, झाँसी और भारत के विभिन्न डेस्टिनेशन वेन्यू पर सेवाएँ। एडमिन डैशबोर्ड से सटीक अनुभव और विवरण अपडेट करें।',
+    '[{"id":"team-1","name":"[Lead Photographer — Name Placeholder]","role":"Lead Storyteller & Photographer","roleHi":"प्रमुख स्टोरीटेलर और फ़ोटोग्राफ़र","bio":"Placeholder bio: Leads candid storytelling, couple direction, and editorial curation.","bioHi":"प्लेसहोल्डर परिचय: कैंडिड स्टोरीटेलिंग और कपल पोर्ट्रेट का नेतृत्व।","photoUrl":"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"},{"id":"team-2","name":"[Lead Cinematographer — Name Placeholder]","role":"Director of Wedding Films","roleHi":"वेडिंग फ़िल्म निर्देशक","bio":"Placeholder bio: Directs cinematic wedding films, audio storytelling, and aerial framing.","bioHi":"प्लेसहोल्डर परिचय: सिनेमाई वेडिंग फ़िल्में, ऑडियो स्टोरीटेलिंग और एडिटिंग निर्देशन।","photoUrl":"https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"},{"id":"team-3","name":"[Post-Production Lead — Name Placeholder]","role":"Editing & Album Curation","roleHi":"एडिटिंग और एल्बम क्यूरेटर","bio":"Placeholder bio: Oversees natural colour grading, archival prints, and timely delivery.","bioHi":"प्लेसहोल्डर परिचय: कलर ग्रेडिंग, एल्बम डिज़ाइन और समय पर डिलीवरी।","photoUrl":"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"}]'
+);
+
+INSERT INTO services (slug, name, name_hi, description, description_hi, icon_name, enabled, sort_order) VALUES
+('wedding-photography', 'Wedding Photography', 'वेडिंग फ़ोटोग्राफ़ी', 'Complete editorial & storytelling photography across your wedding functions.', 'आपके विवाह के सभी समारोहों की संपूर्ण और कहानी-आधारित फ़ोटोग्राफ़ी।', 'Camera', TRUE, 1),
+('traditional-photography', 'Traditional Photography', 'ट्रेडिशनल फ़ोटोग्राफ़ी', 'Warm, well-lit portraits of every family member, elder, and sacred ritual.', 'परिवार के हर सदस्य, बुजुर्गों और पवित्र रस्मों के स्पष्ट और पारंपरिक फ़ोटो।', 'Users', TRUE, 2),
+('candid-photography', 'Candid Photography', 'कैंडिड फ़ोटोग्राफ़ी', 'Unposed laughter, happy tears, and genuine emotions captured unobtrusively.', 'बिना पोज़ के स्वाभाविक मुस्कान, खुशी के आँसू और सच्ची भावनाओं के पल।', 'Heart', TRUE, 3),
+('wedding-cinematography', 'Wedding Cinematography', 'वेडिंग सिनेमैटोग्राफ़ी', 'Heartfelt cinematic wedding films with authentic vows, music, and family voices.', 'सच्चे संवाद, संगीत और परिवार की आवाज़ के साथ सिनेमाई वेडिंग फ़िल्में।', 'Film', TRUE, 4),
+('traditional-videography', 'Traditional Videography', 'ट्रेडिशनल वीडियोग्राफ़ी', 'Full-length documentation of ceremonies so no ritual or blessing is missed.', 'सभी रस्मों और आशीर्वादों की पूर्ण लंबाई की पारंपरिक वीडियो रिकॉर्डिंग।', 'Video', TRUE, 5),
+('pre-wedding-photography', 'Pre-Wedding Photography', 'प्री-वेडिंग फ़ोटोग्राफ़ी', 'Relaxed couple portraits at heritage spots in Gwalior or destination locations.', 'ग्वालियर के ऐतिहासिक स्थलों या डेस्टिनेशन लोकेशन पर सहज कपल पोर्ट्रेट।', 'Sparkles', TRUE, 6),
+('pre-wedding-cinematography', 'Pre-Wedding Cinematography', 'प्री-वेडिंग सिनेमैटोग्राफ़ी', 'Short, poetic pre-wedding films crafted to reflect your personalities.', 'आपके व्यक्तित्व और कहानी को दर्शाती संक्षिप्त प्री-वेडिंग फ़िल्म।', 'Clapperboard', TRUE, 7),
+('drone-photography-videography', 'Drone Photography & Videography', 'ड्रोन फ़ोटोग्राफ़ी और वीडियोग्राफ़ी', 'Sweeping aerial views of baraat processions and heritage venues (where permitted).', 'बारात और वेन्यू के भव्य एरियल दृश्य (नियमानुसार अनुमति वाले क्षेत्रों में)।', 'Plane', TRUE, 8),
+('wedding-albums', 'Wedding Albums', 'वेडिंग एल्बम', 'Heirloom lay-flat printed albums curated for generations to revisit.', 'पीढ़ियों तक सहेजने योग्य प्रीमियम प्रिंटेड वेडिंग एल्बम।', 'BookOpen', TRUE, 9),
+('instagram-reels-highlights', 'Instagram Reels & Highlight Videos', 'इंस्टाग्राम रील्स और हाइलाइट वीडियो', 'Quick-turnaround vertical reels and teasers ready to share with friends and family.', 'परिवार और दोस्तों के साथ तुरंत साझा करने के लिए शॉर्ट रील्स और टीज़र।', 'Smartphone', TRUE, 10);
+
+INSERT INTO wedding_packages (tier, name, name_hi, tagline, tagline_hi, description, description_hi, inclusions_json, inclusions_hi_json, highlighted, pricing_label, pricing_label_hi, sort_order) VALUES
+('Silver', 'Silver', 'सिल्वर', 'Essential Coverage', 'आवश्यक कवरेज',
+ 'Ideal for intimate weddings and families seeking clean, heartfelt photography and traditional video.',
+ 'छोटे या आत्मीय विवाह समारोहों के लिए उपयुक्त, जहाँ स्पष्ट फ़ोटोग्राफ़ी और पारंपरिक वीडियो की आवश्यकता हो।',
+ '["Basic wedding photography","Traditional videography","Edited digital photographs","Essential event coverage"]',
+ '["बेसिक वेडिंग फ़ोटोग्राफ़ी","ट्रेडिशनल वीडियोग्राफ़ी","एडिटेड डिजिटल फ़ोटोग्राफ़्स","मुख्य कार्यक्रमों की कवरेज"]',
+ FALSE, 'Price on Enquiry', 'पूछताछ पर मूल्य', 1),
+('Gold', 'Gold', 'गोल्ड', 'Popular Storytelling', 'सबसे लोकप्रिय पैकेज',
+ 'Our most chosen tier — balancing candid storytelling, family portraits, pre-wedding, and a cinematic film.',
+ 'हमारा सबसे लोकप्रिय पैकेज — कैंडिड फ़ोटोग्राफ़ी, पारिवारिक पोर्ट्रेट, प्री-वेडिंग और सिनेमाई फ़िल्म का संतुलन।',
+ '["Candid photography","Traditional photography","Cinematic wedding film","Pre-wedding shoot"]',
+ '["कैंडिड फ़ोटोग्राफ़ी","ट्रेडिशनल फ़ोटोग्राफ़ी","सिनेमैटिक वेडिंग फ़िल्म","प्री-वेडिंग शूट"]',
+ TRUE, 'Price on Enquiry', 'पूछताछ पर मूल्य', 2),
+('Platinum', 'Platinum', 'प्लैटिनम', 'Complete Celebration', 'संपूर्ण उत्सव कवरेज',
+ 'Designed for multi-day celebrations with aerial views, a handcrafted album, and social highlight reels.',
+ 'कई दिनों के भव्य समारोहों के लिए, ड्रोन दृश्य, प्रीमियम एल्बम और हाइलाइट रील्स के साथ।',
+ '["Complete photography coverage","Cinematography","Drone coverage (where permitted)","Pre-wedding shoot","Premium wedding album","Highlight reels"]',
+ '["संपूर्ण फ़ोटोग्राफ़ी कवरेज","सिनेमैटोग्राफ़ी","ड्रोन कवरेज (जहाँ अनुमति हो)","प्री-वेडिंग शूट","प्रीमियम वेडिंग एल्बम","हाइलाइट रील्स"]',
+ FALSE, 'Price on Enquiry', 'पूछताछ पर मूल्य', 3),
+('Diamond', 'Diamond', 'डायमंड', 'Luxury Heirloom Experience', 'लक्ज़री हेरिटेज अनुभव',
+ 'Full multi-crew photography and cinema unit covering every function from first ritual to grand reception.',
+ 'पहली रस्म से लेकर भव्य रिसेप्शन तक हर पल को सहेजने के लिए पूर्ण फ़ोटोग्राफ़ी और सिनेमा टीम।',
+ '["Full photography team","Multiple cinematographers","Premium cinematic film","Drone cinematography","Pre-wedding shoot","Premium albums","Social media reels","Complete event coverage"]',
+ '["पूर्ण फ़ोटोग्राफ़ी टीम","मल्टीपल सिनेमैटोग्राफ़र्स","प्रीमियम सिनेमैटिक फ़िल्म","ड्रोन सिनेमैटोग्राफ़ी","प्री-वेडिंग शूट","प्रीमियम एल्बम्स","सोशल मीडिया रील्स","संपूर्ण कार्यक्रम कवरेज"]',
+ FALSE, 'Price on Enquiry', 'पूछताछ पर मूल्य', 4);
+
+INSERT INTO wedding_stories (
+    slug, title, title_hi, couple_name, location, location_hi, category,
+    cover_image_url, cover_image_alt, summary, summary_hi, story_text, story_text_hi,
+    video_url, behind_the_scenes_text, behind_the_scenes_text_hi, behind_the_scenes_image_url,
+    featured, published_at
+) VALUES
+(
+    'sample-heritage-wedding-gwalior',
+    '[Sample] A Heritage Courtyard Wedding in Gwalior',
+    '[सैंपल] ग्वालियर के ऐतिहासिक प्रांगण में शाही विवाह',
+    '[Sample Couple 1]',
+    'Gwalior, Madhya Pradesh',
+    'ग्वालियर, मध्य प्रदेश',
+    'wedding-photography',
+    'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=1200&q=80',
+    'Indian bride and groom during traditional wedding ceremony',
+    'A two-day winter celebration filled with warm marigold tones, folk melodies, and quiet family blessings.',
+    'गेंदे के फूलों की सजावट, लोक गीतों और परिवार के आशीर्वाद से सजा दो दिवसीय शीतकालीन विवाह।',
+    'Placeholder wedding story: Set against sandstone arches in Gwalior, this celebration brought two families together over three heartfelt events — an intimate morning haldi, a musical sangeet evening under the stars, and traditional pheras at dusk. Our focus remained on unhurried portraits and genuine family interactions.',
+    'प्लेसहोल्डर वेडिंग कहानी: ग्वालियर की ऐतिहासिक वास्तुकला के बीच तीन आत्मीय कार्यक्रमों — सुबह की हल्दी, संगीत संध्या और गोधूलि बेला में पारंपरिक फेरों में दो परिवारों का मिलन।',
+    'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+    'Shot with natural dusk light and compact prime lenses to keep family rituals undisturbed.',
+    'रस्मों की सहजता बनाए रखने के लिए प्राकृतिक रोशनी और शांत कैमरा सेटअप का उपयोग किया गया।',
+    'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80',
+    TRUE,
+    '2026-02-15'
+),
+(
+    'sample-palace-wedding-film',
+    '[Sample] Vows & Echoes — A Cinematic Wedding Film',
+    '[सैंपल] वचन और भावनाएँ — एक सिनेमाई वेडिंग फ़िल्म',
+    '[Sample Couple 2]',
+    'City Centre, Gwalior',
+    'सिटी सेंटर, ग्वालियर',
+    'wedding-films',
+    'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80',
+    'Indian wedding couple framed in warm evening light',
+    'Recorded live family speeches and traditional shehnai woven into a timeless wedding highlight film.',
+    'परिवार के भावुक संदेशों और पारंपरिक शहनाई की धुनों के साथ बनी एक यादगार वेडिंग फ़िल्म।',
+    'Placeholder wedding film story: Rather than staging dramatic scenes, our cinema team focused on capturing the parents'' blessings, playful sangeet rehearsals, and the quiet calm right before the varmala.',
+    'प्लेसहोल्डर फ़िल्म कहानी: बनावटी दृश्यों के बजाय हमारी टीम ने माता-पिता के आशीर्वाद, संगीत की मस्ती और वरमाला से पहले के शांत पलों को कैद किया।',
+    'https://www.youtube.com/watch?v=ysz5S6PUM-U',
+    NULL, NULL, NULL,
+    TRUE,
+    '2026-01-22'
+),
+(
+    'sample-pre-wedding-golden-hour',
+    '[Sample] Golden Hour Pre-Wedding Portraits',
+    '[सैंपल] सुनहरी शाम में प्री-वेडिंग पोर्ट्रेट्स',
+    '[Sample Couple 3]',
+    'Mitawali & Gwalior Fort Outskirts',
+    'मितावली और ग्वालियर किला परिसर',
+    'pre-wedding',
+    'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80',
+    'Couple walking together at golden hour',
+    'An effortless sunrise and sunset session celebrating Gwalior''s timeless stone architecture.',
+    'ग्वालियर की ऐतिहासिक पाषाण वास्तुकला के बीच सूर्योदय और सूर्यास्त के समय सहज कपल शूट।',
+    'Placeholder pre-wedding story: Designed to help the couple feel comfortable in front of the camera before the wedding week begins, this relaxed session used natural morning light and minimal styling.',
+    'प्लेसहोल्डर प्री-वेडिंग कहानी: शादी से पहले कैमरे के साथ सहज होने के लिए प्राकृतिक रोशनी में एक शांत और सरल सेशन।',
+    NULL, NULL, NULL, NULL,
+    TRUE,
+    '2026-01-08'
+),
+(
+    'sample-traditional-haldi-candid',
+    '[Sample] Morning Haldi & Traditional Rituals',
+    '[सैंपल] सुबह की हल्दी और पारंपरिक रस्में',
+    '[Sample Couple 4]',
+    'Lashkar, Gwalior',
+    'लश्कर, ग्वालियर',
+    'traditional-candid',
+    'https://images.unsplash.com/photo-1595407753234-0882f1e77954?auto=format&fit=crop&w=1200&q=80',
+    'Traditional Indian bridal mehendi and ceremony details',
+    'Vibrant turmeric traditions, playful cousins, and heartfelt candid laughter at a family home wedding.',
+    'पारिवारिक घर में आयोजित हल्दी की रस्म, अपनों की हँसी और पारंपरिक रीति-रिवाजों की झलक।',
+    'Placeholder traditional & candid story: Home weddings carry an unmatched warmth. From elders singing traditional banna-banni songs to candid laughter during haldi, every frame celebrates togetherness.',
+    'प्लेसहोल्डर कहानी: घर में होने वाली शादियों की आत्मीयता अनोखी होती है — पारंपरिक गीतों से लेकर हल्दी की मस्ती तक हर पल को सहेजा गया।',
+    NULL, NULL, NULL, NULL,
+    FALSE,
+    '2025-12-18'
+);
+
+INSERT INTO story_photos (story_id, url, alt, sort_order) VALUES
+(1, 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=1200&q=80', 'Bride and groom smiling together during wedding rituals', 1),
+(1, 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80', 'Traditional bridal portrait in red and gold attire', 2),
+(1, 'https://images.unsplash.com/photo-1595407753234-0882f1e77954?auto=format&fit=crop&w=1200&q=80', 'Close-up of traditional mehendi and wedding bangles', 3),
+(1, 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80', 'Decorated floral mandap setting before the ceremony', 4),
+(2, 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80', 'Couple portrait during evening reception', 1),
+(2, 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80', 'Wedding celebration lights and candid moment', 2),
+(2, 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80', 'Floral wedding decor details', 3),
+(3, 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80', 'Couple walking outdoors in warm sunlight', 1),
+(3, 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=80', 'Romantic pre-wedding couple portrait', 2),
+(4, 'https://images.unsplash.com/photo-1595407753234-0882f1e77954?auto=format&fit=crop&w=1200&q=80', 'Mehendi details and traditional bangles', 1),
+(4, 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=1200&q=80', 'Couple smiling during traditional ceremony', 2);
+
+INSERT INTO videos (title, title_hi, category, video_url, thumbnail_url, featured, sort_order) VALUES
+('[Sample] Heritage Courtyard Wedding Teaser', '[सैंपल] हेरिटेज कोर्टयार्ड वेडिंग टीज़र', 'wedding-films', 'https://www.youtube.com/watch?v=dQw4w9WgXcQ', 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?auto=format&fit=crop&w=1000&q=80', TRUE, 1),
+('[Sample] Palace Reception Highlight Film', '[सैंपल] पैलेस रिसेप्शन हाइलाइट फ़िल्म', 'wedding-films', 'https://www.youtube.com/watch?v=ysz5S6PUM-U', 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1000&q=80', TRUE, 2);
+
+INSERT INTO testimonials (client_name, location, quote, quote_hi, event_type, enabled, sort_order) VALUES
+('[Sample Client Family 1]', 'City Centre, Gwalior',
+ 'Placeholder review: The team made our parents and elders feel completely comfortable throughout three busy wedding days. Looking at the photographs still brings tears of joy.',
+ 'प्लेसहोल्डर समीक्षा: पूरी टीम ने तीन दिनों के कार्यक्रम में हमारे माता-पिता और बुजुर्गों को बेहद सहज रखा। तस्वीरें देखकर आज भी खुशी के आँसू आ जाते हैं।',
+ 'Wedding Photography & Film', TRUE, 1),
+('[Sample Client Family 2]', 'Lashkar, Gwalior',
+ 'Placeholder review: Simple communication, transparent package planning, and punctual delivery. Our wedding film felt deeply personal rather than overly staged.',
+ 'प्लेसहोल्डर समीक्षा: सरल संवाद, स्पष्ट पैकेज योजना और समय पर डिलीवरी। हमारी वेडिंग फ़िल्म बिल्कुल प्राकृतिक और आत्मीय लगी।',
+ 'Gold Package', TRUE, 2),
+('[Sample Client Family 3]', 'Jhansi Road, Gwalior',
+ 'Placeholder review: From our pre-wedding shoot to the final printed album, everything was handled with warmth and care.',
+ 'प्लेसहोल्डर समीक्षा: प्री-वेडिंग शूट से लेकर अंतिम प्रिंटेड एल्बम तक, हर काम बेहद सलीके और अपनापन से किया गया।',
+ 'Platinum Package', TRUE, 3);

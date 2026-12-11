@@ -1,0 +1,6 @@
+package com.gwaliorstudio.wedding.repository;
+
+import com.gwaliorstudio.wedding.entity.SiteSettings;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface SiteSettingsRepository extends JpaRepository<SiteSettings, Long> {}

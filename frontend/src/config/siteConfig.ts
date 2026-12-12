@@ -12,7 +12,7 @@ export const defaultSiteConfig: SiteConfig = {
   city: 'Gwalior, Madhya Pradesh',
   cityHi: 'ग्वालियर, मध्य प्रदेश',
   phone: '+91 98000 00000',
-  whatsappNumber: '919800000000',
+  whatsappNumber: '919303182473',
   email: 'hello@agencyname.example',
   address: 'Studio Address Line 1, City Centre, Gwalior, Madhya Pradesh 474011',
   addressHi: 'स्टूडियो पता पंक्ति 1, सिटी सेंटर, ग्वालियर, मध्य प्रदेश 474011',

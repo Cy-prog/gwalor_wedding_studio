@@ -53,7 +53,7 @@ export function AboutPage() {
       />
 
       {/* 1. Hero Banner */}
-      <section className="relative py-20 sm:py-28 bg-ink text-ivory overflow-hidden">
+      <section className="relative py-24 sm:py-32 bg-ink text-ivory overflow-hidden">
         <div className="absolute inset-0">
           <OptimizedImage
             src={aboutContent.heroImageUrl || siteConfig.heroImageUrl}
@@ -63,30 +63,32 @@ export function AboutPage() {
             aspectClassName="w-full h-full"
             className="w-full h-full object-cover opacity-55"
           />
-          <div className="absolute inset-0 bg-ink/55" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/50 to-ink/35" />
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-gold-soft font-semibold">
+          <p className="text-xs sm:text-sm uppercase tracking-[0.22em] text-gold-soft font-semibold">
             {isHindi ? siteConfig.cityHi : siteConfig.city}
           </p>
-          <h1 className="mt-3 font-serif text-4xl sm:text-6xl font-medium text-ivory">
+          <h1 className="mt-3 font-serif text-4xl sm:text-6xl font-medium text-ivory leading-tight">
             {heroTitle}
           </h1>
-          <p className="mt-4 text-base sm:text-xl text-ivory/90 max-w-2xl mx-auto leading-relaxed">
+          <div className="w-14 h-px bg-gold-light mx-auto my-5 opacity-80" />
+          <p className="text-base sm:text-xl text-ivory/90 max-w-2xl mx-auto leading-relaxed">
             {tagline}
           </p>
         </div>
       </section>
 
       {/* 2. "Why We Love What We Do" */}
-      <section className="py-14 sm:py-20 border-b border-beige">
+      <section className="py-16 sm:py-24 border-b border-beige">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <MotionReveal>
             <h2 className="font-serif text-3xl sm:text-5xl font-medium text-ink">
               {whyTitle}
             </h2>
-            <p className="mt-5 text-base sm:text-xl text-ink-muted leading-relaxed">
+            <div className="w-10 h-px bg-gold/60 mx-auto my-5" />
+            <p className="text-lg sm:text-xl text-ink-muted leading-relaxed">
               {whyBody}
             </p>
           </MotionReveal>
@@ -95,7 +97,7 @@ export function AboutPage() {
 
       {/* 3. "Our Story in Slices" — Full-bleed photos on phone, alternating rows on tablet/desktop */}
       {slices.length > 0 && (
-        <section className="py-14 sm:py-20 bg-cream border-b border-beige">
+        <section className="py-16 sm:py-24 bg-cream border-b border-beige">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
               <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-gold font-semibold">
@@ -106,27 +108,28 @@ export function AboutPage() {
               </h2>
             </div>
 
-            <div className="space-y-12 sm:space-y-16">
+            <div className="space-y-14 sm:space-y-20">
               {slices.map((slice, idx) => {
                 const isEven = idx % 2 === 1;
                 const sliceTitle = isHindi ? slice.titleHi : slice.title;
                 const sliceText = isHindi ? slice.textHi : slice.text;
+                const chapterNum = String(idx + 1).padStart(2, '0');
 
                 return (
-                  <MotionReveal key={slice.id} delay={idx * 0.05}>
-                    <div className="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-10 items-center">
+                  <MotionReveal key={slice.id} delay={idx * 0.04}>
+                    <div className="grid grid-cols-1 md:grid-cols-12 gap-7 sm:gap-12 items-center">
                       <div
                         className={`md:col-span-6 -mx-4 sm:mx-0 ${
                           isEven ? 'md:order-2' : 'md:order-1'
                         }`}
                       >
-                        <div className="aspect-[4/3] sm:rounded-xl overflow-hidden border-y sm:border border-beige bg-beige">
+                        <div className="group aspect-[4/3] sm:rounded-2xl overflow-hidden border-y sm:border border-beige bg-beige shadow-sm">
                           <OptimizedImage
                             src={slice.imageUrl}
                             alt={slice.imageAlt || sliceTitle}
                             sizes="(max-width: 768px) 100vw, 50vw"
                             aspectClassName="w-full h-full"
-                            className="w-full h-full object-cover"
+                            className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                           />
                         </div>
                       </div>
@@ -136,7 +139,10 @@ export function AboutPage() {
                           isEven ? 'md:order-1' : 'md:order-2'
                         }`}
                       >
-                        <h3 className="font-serif text-2xl sm:text-4xl font-semibold text-ink">
+                        <span className="font-serif text-xl italic text-gold font-medium">
+                          {chapterNum}
+                        </span>
+                        <h3 className="mt-1 font-serif text-2xl sm:text-4xl font-semibold text-ink">
                           {sliceTitle}
                         </h3>
                         <p className="mt-3 text-base sm:text-lg text-ink-muted leading-relaxed">
@@ -152,7 +158,7 @@ export function AboutPage() {
         </section>
       )}
 
-      {/* 4. One Large Client Testimonial Pull-Quote (Admin-managed) */}
+      {/* 4. One Large Client Testimonial Pull-Quote */}
       {featuredTestimonial && (
         <section className="py-16 sm:py-24 bg-ivory border-b border-beige">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
@@ -160,16 +166,17 @@ export function AboutPage() {
               <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-gold font-semibold">
                 {t('about.testimonialEyebrow')}
               </p>
-              <Quote className="w-10 h-10 text-gold/60 mx-auto mt-5 mb-4" />
+              <Quote className="w-10 h-10 text-gold/55 mx-auto mt-5 mb-4" />
               <blockquote className="font-serif text-2xl sm:text-4xl font-normal italic text-ink leading-snug">
                 &ldquo;
                 {isHindi ? featuredTestimonial.quoteHi : featuredTestimonial.quote}
                 &rdquo;
               </blockquote>
-              <p className="mt-6 font-semibold text-base text-ink">
+              <div className="w-10 h-px bg-gold/50 mx-auto my-6" />
+              <p className="font-semibold text-base text-ink">
                 {featuredTestimonial.clientName}
               </p>
-              <p className="text-sm text-ink-subtle">
+              <p className="text-sm text-ink-subtle mt-0.5">
                 {featuredTestimonial.eventType} • {featuredTestimonial.location}
               </p>
             </MotionReveal>
@@ -178,7 +185,7 @@ export function AboutPage() {
       )}
 
       {/* 5. Meet the Team */}
-      <section className="py-14 sm:py-20 bg-cream border-b border-beige">
+      <section className="py-16 sm:py-24 bg-cream border-b border-beige">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto">
             <h2 className="font-serif text-3xl sm:text-5xl font-medium text-ink">
@@ -188,25 +195,25 @@ export function AboutPage() {
 
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
             {aboutContent.teamMembers.map((member, idx) => (
-              <MotionReveal key={member.id} delay={idx * 0.06}>
-                <div className="h-full bg-ivory border border-beige rounded-xl overflow-hidden flex flex-col">
+              <MotionReveal key={member.id} delay={idx * 0.05}>
+                <div className="group h-full bg-ivory border border-beige rounded-2xl overflow-hidden flex flex-col shadow-xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
                   <div className="aspect-[4/3] overflow-hidden">
                     <OptimizedImage
                       src={member.photoUrl}
                       alt={member.name}
                       sizes="(max-width: 768px) 100vw, 33vw"
                       aspectClassName="w-full h-full"
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                     />
                   </div>
-                  <div className="p-5 sm:p-6 flex-1">
+                  <div className="p-6 flex-1">
                     <h3 className="font-serif text-2xl font-semibold text-ink">
                       {member.name}
                     </h3>
-                    <p className="mt-1 text-sm font-semibold uppercase tracking-wider text-gold">
+                    <p className="mt-1 text-xs sm:text-sm font-semibold uppercase tracking-wider text-gold">
                       {isHindi ? member.roleHi : member.role}
                     </p>
-                    <p className="mt-2.5 text-base text-ink-muted leading-relaxed">
+                    <p className="mt-3 text-base text-ink-muted leading-relaxed">
                       {isHindi ? member.bioHi : member.bio}
                     </p>
                   </div>
@@ -218,7 +225,7 @@ export function AboutPage() {
       </section>
 
       {/* 6. Our Creative Approach + Link to Services */}
-      <section className="py-14 sm:py-20 bg-ivory border-b border-beige">
+      <section className="py-16 sm:py-24 bg-ivory border-b border-beige">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
@@ -242,8 +249,8 @@ export function AboutPage() {
             {approachPoints.slice(0, 4).map((point, idx) => {
               const Icon = APPROACH_ICONS[idx % APPROACH_ICONS.length];
               return (
-                <MotionReveal key={idx} delay={idx * 0.05}>
-                  <div className="h-full bg-cream border border-beige rounded-xl p-6 flex items-start gap-4">
+                <MotionReveal key={idx} delay={idx * 0.04}>
+                  <div className="h-full bg-cream border border-beige rounded-2xl p-6 flex items-start gap-4 hover:border-gold/60 transition-colors">
                     <div className="w-11 h-11 rounded-lg bg-gold-soft flex items-center justify-center shrink-0">
                       <Icon className="w-5 h-5 text-gold-hover" />
                     </div>
@@ -259,7 +266,7 @@ export function AboutPage() {
       </section>
 
       {/* 7. Warm Closing Block */}
-      <section className="py-14 sm:py-20 bg-beige/60 text-center px-4">
+      <section className="py-16 sm:py-24 bg-beige/60 text-center px-4">
         <div className="max-w-3xl mx-auto">
           <MotionReveal>
             <p className="font-serif text-2xl sm:text-4xl font-medium text-ink leading-snug">
@@ -269,7 +276,7 @@ export function AboutPage() {
               <button
                 type="button"
                 onClick={() => openEnquiryModal({ package: 'Custom' })}
-                className="w-full sm:w-auto min-h-[52px] px-7 rounded-md bg-gold text-white font-medium text-base hover:bg-gold-hover transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full sm:w-auto min-h-[52px] px-7 rounded-md bg-gold text-white font-medium text-base hover:bg-gold-hover hover:shadow-sm active:scale-[0.98] transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
               >
                 {t('nav.getQuote')}
                 <ArrowRight className="w-5 h-5" />
@@ -278,7 +285,7 @@ export function AboutPage() {
                 href={waHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto min-h-[52px] px-7 rounded-md bg-whatsapp text-white font-medium text-base hover:bg-whatsapp-hover transition-colors inline-flex items-center justify-center gap-2"
+                className="w-full sm:w-auto min-h-[52px] px-7 rounded-md bg-whatsapp text-white font-medium text-base hover:bg-whatsapp-hover hover:shadow-sm active:scale-[0.98] transition-all inline-flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-5 h-5" />
                 {t('servicesPage.whatsappUs')}

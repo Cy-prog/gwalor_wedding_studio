@@ -105,7 +105,17 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 2. Short Agency Intro */}
+      {/* 2. Calm Trust Strip + Short Agency Intro */}
+      <section className="bg-cream border-b border-beige py-4 px-4">
+        <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-xs sm:text-sm tracking-wide text-ink-muted font-medium text-center">
+          <span>{isHindi ? 'ग्वालियर • चंबल • डेस्टिनेशन वेडिंग' : 'Gwalior • Chambal • Destination Weddings'}</span>
+          <span className="hidden sm:inline text-gold">•</span>
+          <span>{isHindi ? 'सरल व्यक्तिगत कोटेशन' : 'Personalised Written Quotations'}</span>
+          <span className="hidden sm:inline text-gold">•</span>
+          <span>{isHindi ? 'हिंदी और अंग्रेज़ी सहायता' : 'English & हिन्दी Support'}</span>
+        </div>
+      </section>
+
       <section className="py-16 sm:py-24 bg-ivory border-b border-beige">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <MotionReveal>

@@ -17,10 +17,9 @@ export function Header() {
     document.documentElement.lang = isHindi ? 'hi' : 'en';
   }, [isHindi]);
 
-  const toggleLanguage = () => {
-    const next = isHindi ? 'en' : 'hi';
-    i18n.changeLanguage(next);
-    localStorage.setItem('lang', next);
+  const setLanguage = (lang: 'en' | 'hi') => {
+    i18n.changeLanguage(lang);
+    localStorage.setItem('lang', lang);
   };
 
   const navItems = [
@@ -32,20 +31,20 @@ export function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-ivory/95 backdrop-blur-sm border-b border-beige">
+    <header className="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-beige/90">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
         {/* Wordmark Placeholder */}
         <Link to="/" className="flex flex-col leading-tight group min-w-0">
           <span className="font-serif text-2xl sm:text-3xl font-semibold tracking-wide text-ink group-hover:text-gold transition-colors truncate">
             {brandName}
           </span>
-          <span className="text-xs uppercase tracking-[0.18em] text-ink-subtle truncate">
+          <span className="text-[11px] uppercase tracking-[0.2em] text-ink-subtle truncate">
             {cityLabel}
           </span>
         </Link>
 
         {/* Tablet & Desktop Navigation */}
-        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-5 lg:gap-7">
+        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-6 lg:gap-8">
           {navItems.map((item) => (
             <NavLink
               key={item.to}
@@ -66,19 +65,38 @@ export function Header() {
 
         {/* Always-Visible Actions */}
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-          <button
-            type="button"
-            onClick={toggleLanguage}
-            aria-label="Toggle language between English and Hindi"
-            className="min-h-[48px] px-3 sm:px-3.5 rounded-md border border-sand bg-cream text-sm font-medium text-ink hover:border-gold transition-colors cursor-pointer"
+          {/* Segmented EN | हिं Pill */}
+          <div
+            role="group"
+            aria-label="Language switcher"
+            className="inline-flex items-center rounded-md border border-sand bg-cream p-0.5"
           >
-            {isHindi ? 'EN' : 'हिं'}
-          </button>
+            <button
+              type="button"
+              onClick={() => setLanguage('en')}
+              aria-pressed={!isHindi}
+              className={`min-h-[42px] px-2.5 rounded text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
+                !isHindi ? 'bg-ivory text-ink shadow-xs' : 'text-ink-subtle hover:text-ink'
+              }`}
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              onClick={() => setLanguage('hi')}
+              aria-pressed={isHindi}
+              className={`min-h-[42px] px-2.5 rounded text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
+                isHindi ? 'bg-ivory text-ink shadow-xs' : 'text-ink-subtle hover:text-ink'
+              }`}
+            >
+              हिं
+            </button>
+          </div>
 
           <button
             type="button"
             onClick={() => openEnquiryModal('Custom')}
-            className="inline-flex items-center justify-center min-h-[48px] px-3.5 sm:px-5 rounded-md bg-gold text-white font-medium text-sm sm:text-base hover:bg-gold-hover transition-colors shadow-xs cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center justify-center min-h-[48px] px-4 sm:px-5 rounded-md bg-gold text-white font-medium text-sm sm:text-base hover:bg-gold-hover hover:shadow-sm active:scale-[0.98] transition-all cursor-pointer whitespace-nowrap"
           >
             {t('nav.getQuote')}
           </button>

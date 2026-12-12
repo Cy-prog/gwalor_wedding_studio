@@ -21,7 +21,7 @@ export function FloatingWhatsApp() {
       <a
         href={telHref}
         aria-label={t('common.callNow')}
-        className="inline-flex items-center gap-2 min-h-[48px] px-4 rounded-full bg-ivory text-ink border border-sand font-medium text-sm sm:text-base shadow-md hover:border-gold transition-colors"
+        className="inline-flex items-center justify-center gap-2 min-h-[48px] min-w-[48px] sm:px-4 rounded-full bg-ivory/95 backdrop-blur-sm text-ink border border-sand font-medium text-sm sm:text-base shadow-md hover:border-gold hover:-translate-y-0.5 transition-all"
       >
         <Phone className="w-5 h-5 text-gold shrink-0" />
         <span className="hidden sm:inline">{t('common.callNow')}</span>
@@ -32,7 +32,7 @@ export function FloatingWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={t('common.whatsappChat')}
-        className="inline-flex items-center gap-2.5 min-h-[52px] px-4 sm:px-5 rounded-full bg-whatsapp text-white font-medium text-sm sm:text-base shadow-lg hover:bg-whatsapp-hover transition-colors"
+        className="inline-flex items-center justify-center gap-2.5 min-h-[52px] min-w-[52px] sm:px-5 rounded-full bg-whatsapp text-white font-medium text-sm sm:text-base shadow-lg hover:bg-whatsapp-hover hover:-translate-y-0.5 transition-all"
       >
         <MessageCircle className="w-6 h-6 shrink-0" />
         <span className="hidden sm:inline">{t('common.whatsappChat')}</span>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 interface OptimizedImageProps {
   src: string;
@@ -48,12 +48,20 @@ export function OptimizedImage({
   priority = false,
   aspectClassName = '',
 }: OptimizedImageProps) {
-  const [loaded, setLoaded] = useState(false);
+  const imgRef = useRef<HTMLImageElement | null>(null);
+  const [loaded, setLoaded] = useState(priority);
   const srcSet = buildResponsiveSrcSet(src);
+
+  useEffect(() => {
+    if (imgRef.current?.complete && imgRef.current.naturalWidth > 0) {
+      setLoaded(true);
+    }
+  }, [src]);
 
   return (
     <div className={`relative overflow-hidden bg-beige ${aspectClassName}`}>
       <img
+        ref={imgRef}
         src={src}
         srcSet={srcSet}
         sizes={srcSet ? sizes : undefined}
@@ -62,7 +70,7 @@ export function OptimizedImage({
         decoding={priority ? 'sync' : 'async'}
         fetchPriority={priority ? 'high' : 'auto'}
         onLoad={() => setLoaded(true)}
-        className={`transition-opacity duration-500 ${
+        className={`transition-opacity duration-300 ease-out ${
           loaded ? 'opacity-100' : 'opacity-0'
         } ${className}`}
       />

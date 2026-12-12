@@ -2,6 +2,7 @@ import { Suspense, lazy } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { EnquiryModal } from './components/EnquiryModal';
 import { PublicLayout } from './components/PublicLayout';
+import { ScrollToTop } from './components/ScrollToTop';
 import { EnquiryModalProvider } from './context/EnquiryModalContext';
 import { PublicDataProvider } from './context/PublicDataContext';
 import { HomePage } from './pages/HomePage';
@@ -44,6 +45,7 @@ export function App() {
     <PublicDataProvider>
       <EnquiryModalProvider>
         <BrowserRouter>
+          <ScrollToTop />
           <Suspense fallback={<RouteFallback />}>
             <Routes>
               <Route
